@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IFGT Studio — Dijital araçlar</title>
+<meta name="description" content="Dosya dönüştürme, QR kod ve belge hazırlama araçları.">
+<link rel="icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="mark">I</span> IFGT <span class="light">Studio</span></a>
+<nav aria-label="Ana menü"><a href="#araclar">Araçlar</a><a href="iletisim/">İletişim</a></nav>
+<button id="account" class="outline">Hesap oluştur <span>↗</span></button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="heroText"><div class="eyebrow"><i></i> DİJİTAL ÇALIŞMA ALANI</div>
+<h1>Dosyaların için<br><em>tek bir stüdyo.</em></h1>
+<p>Dosyalarını dönüştür, QR kod oluştur ve belgelerini birkaç adımda hazırla. İhtiyacın olan araçlar burada.</p>
+<a class="primary" href="#araclar">Araçları keşfet <span>→</span></a>
+</div>
+<div class="art" aria-hidden="true">
+<div class="orbit one"></div><div class="orbit two"></div>
+<div class="sheet back"></div><div class="sheet front"><div class="sheetIcon">✳</div><div class="line long"></div><div class="line"></div><div class="line short"></div></div>
+<div class="float f1">▦</div><div class="float f2">⇄</div>
+</div>
+</section>
+<section id="araclar" class="tools">
+<div class="sectionHead"><div><div class="eyebrow">ARAÇ KÜTÜPHANESİ</div><h2>Ne hazırlamak istersin?</h2></div>
+<label class="search"><span>⌕</span><input id="search" placeholder="Araç ara…" aria-label="Araç ara"></label></div>
+<div class="grid" id="cards">
+<a class="card" href="donustur/" data-key="dosya dönüştür pdf word excel"><span class="icon violet">⇄</span><h3>Dosya dönüştürme</h3><p>PDF, Word, Excel ve görsellerle çalış.</p><span class="arrow">↗</span></a>
+<a class="card" href="fotograf/" data-key="fotoğraf resim küçültme düzenleme"><span class="icon pink">▧</span><h3>Fotoğraf araçları</h3><p>Görselleri düzenle ve boyutlarını küçült.</p><span class="arrow">↗</span></a>
+<a class="card" href="qr/" data-key="qr kod oluştur"><span class="icon blue">▦</span><h3>QR kod</h3><p>Bağlantılardan QR kod oluştur veya oku.</p><span class="arrow">↗</span></a>
+<a class="card" href="cv/" data-key="cv özgeçmiş hazırlama"><span class="icon amber">▤</span><h3>CV hazırlama</h3><p>Özgeçmişini düzenle ve PDF olarak indir.</p><span class="arrow">↗</span></a>
+<a class="card" href="belgeler/" data-key="belge taslak dilekçe menü teklif"><span class="icon mint">≡</span><h3>Belge taslakları</h3><p>Dilekçe, menü ve teklif taslakları hazırla.</p><span class="arrow">↗</span></a>
+</div><p id="empty" hidden>Aramana uygun araç bulunamadı.</p>
+</section>
+<section id="iletisim" class="contact"><div><div class="eyebrow">BİZE ULAŞ</div><h2>İletişim</h2><p>Soru ve önerilerin için bize e-posta gönderebilirsin.</p></div><a href="mailto:ifgtstudio@gmail.com">ifgtstudio@gmail.com ↗</a></section>
+</main>
+<footer class="wrap foot"><span>© IFGT Studio</span><a href="gizlilik.html">Gizlilik ve iletişim</a></footer>
+<dialog id="auth"><div class="dialogHead"><span class="mark">I</span><button id="close" aria-label="Kapat">×</button></div>
+<h2 id="authTitle">Hesap oluştur</h2><p id="authDesc">IFGT Studio hesabını oluştur.</p>
+<button id="google" class="google"><b>G</b> Google ile devam et</button>
+<div class="divider">veya e-posta ile</div>
+<form id="authForm"><label>E-posta<input id="email" type="email" autocomplete="email" required></label>
+<label>Şifre<input id="password" type="password" autocomplete="new-password" minlength="6" required></label>
+<button class="primary" id="submit">Hesap oluştur</button></form>
+<p id="authMessage" role="status"></p><button id="switch" class="textBtn">Zaten hesabın var mı? Giriş yap</button>
+<div class="localProfile"><h3>Bu cihazdaki profilim</h3><p>Bir görünen ad belirleyebilir ve araçlarını favorilere ekleyebilirsin. Bu profil yalnızca bu tarayıcıda saklanır.</p>
+<form id="localForm"><label>Görünen ad<input id="localName" maxlength="60" placeholder="Adın"></label><button class="outline" type="submit">Profili kaydet</button></form>
+<button id="clearLocal" class="textBtn" type="button">Yerel profili sil</button><p id="localStatus" role="status"></p></div>
+<div id="profile" hidden><p id="profileEmail"></p><button id="logout" class="outline">Çıkış yap</button></div>
+</dialog>
+<script src="firebase-config.js"></script><script defer src="account.js"></script><script defer src="profile.js"></script>
+</body></html>

@@ -1,0 +1,51 @@
+:root,:root[data-theme="light"],:root[data-theme="dark"]{color-scheme:dark;--bg:#10111a;--ink:#ececf5;--box:#202131;--alt:#292a3c;--mut:#a6a8bb;--acc:#b6a2ff;--on:#19132d;--link:#c5b4ff}
+body{background:radial-gradient(ellipse at 80% 8%,#24203d 0,transparent 40%),var(--bg);font-size:16px;min-height:100vh}
+.studioTop{border-bottom:1px solid #303143;background:#10111abf}
+.studioBar{max-width:1120px;width:calc(100% - 48px);margin:auto;height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.studioBrand{display:flex;align-items:center;gap:9px;color:var(--ink)!important;font-size:23px;font-weight:750;letter-spacing:-1px}
+.studioBrand b{font-weight:450;color:#c8c8db;margin-left:-4px}
+.studioMark{display:grid;place-items:center;background:linear-gradient(145deg,#d0baff,#7959ef);color:#161024;width:36px;height:36px;border-radius:11px;font-weight:900;box-shadow:0 3px 18px #8a65ff38}
+.studioLinks{display:flex;gap:24px}.studioLinks a{color:var(--mut)}.studioLinks a:hover{color:white}
+main{max-width:1000px;padding:30px 24px 36px}
+.toolHeader{margin:0 0 24px}.backLink{display:inline-block;font-size:14px;margin-bottom:22px;color:var(--mut)!important}.backLink:hover{color:var(--link)!important}
+.toolEyebrow{color:var(--accent,#b5a0ff);font-size:11px;letter-spacing:2px;font-weight:750}
+.toolHeader h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.1;margin:8px 0}
+.toolHeader p{margin:0;color:var(--mut);font-size:17px}
+.toolTabs{display:flex;gap:6px;border:1px solid #303143;background:#191a27;padding:6px;border-radius:16px;margin:0 0 20px}
+.toolTabs button{flex:1;padding:11px 8px;color:var(--mut);border-radius:11px;font-size:15px;white-space:nowrap}
+.toolTabs button span{font-size:19px;margin-right:5px}
+.toolTabs button[aria-pressed=true]{background:#383052;color:#ddd2ff;box-shadow:inset 0 0 0 1px #65538d}
+.workspacePanel{background:linear-gradient(145deg,#202131,#191a27);border:1px solid #303143;border-radius:22px;padding:clamp(16px,3vw,28px)}
+.panelHeading{margin-bottom:20px}.panelHeading h2{font-size:24px;letter-spacing:-.035em;margin:0}.panelHeading p{font-size:15px;color:var(--mut);margin:3px 0 0}
+#alan{background:#191827;border:1px dashed #756397;border-radius:17px;padding:32px 16px;transition:background .15s,border-color .15s}
+#alan:hover,#alan.ust{background:#29233c;border-color:#c5b4ff;outline:2px solid #8f78cf}
+#harf{background:#3d315f;color:#d5c6ff;width:52px;height:52px;border-radius:15px;font-size:30px;margin-bottom:12px}
+#alan strong{font-size:20px}#alan small{font-size:14px;color:var(--mut);line-height:1.6}
+button,input,textarea,select{color:var(--ink);background:#292a3c;border:1px solid #38394e;border-radius:10px}
+button:hover{border-color:#7966ad}.ana,button.ana,#editor button.ana,.satir button{background:var(--acc);color:var(--on);border-color:transparent}
+#editor,#liste,#imzakutu,#cvkutu,#logokutu{background:#191a27;border-radius:14px}
+#editor,#imzakutu,#cvkutu,#logokutu{padding:14px;margin-top:14px}
+#editor button,#editor select{background:#292a3c;border:1px solid #38394e}
+#editor button[aria-pressed=true],#editor button.ana{background:var(--acc);color:var(--on)}
+summary{color:#d8caff;font-weight:600}#hizli{margin-top:18px}
+#qr{border-radius:12px}#imza{background:white}
+#metin,#link,#alanlar input{background:#151622;border:1px solid #404157}
+#metin{display:block;margin-top:8px;padding:12px;width:100%}
+[data-t][aria-pressed=true],[data-m][aria-pressed=true],[data-d][aria-pressed=true]{background:#3d315f;color:#e0d4ff}
+#durum{color:#d0bfff}.alt{margin-top:22px}
+:focus-visible{outline:2px solid #c5b4ff;outline-offset:3px}
+@media(max-width:600px){.studioBar{width:calc(100% - 32px);height:64px}.studioBrand{font-size:19px}.studioLinks{gap:10px;font-size:13px}main{padding:20px 16px}.toolTabs button span{display:none}.toolTabs button{font-size:14px}.workspacePanel{border-radius:17px}#alan{padding:24px 10px}.satir{flex-wrap:wrap}}
+/* Studio controls */
+:root,:root[data-theme="light"],:root[data-theme="dark"]{--acc:#b6a2ff;--on:#19132d;--link:#c5b4ff}
+button.ana,.ana,.satir button,#editor button.ana,#editor button[aria-pressed=true],a.git{background:#b6a2ff!important;color:#19132d!important;border-color:transparent}
+button.ana:hover,.satir button:hover{background:#cbbcff!important}
+.panel input[type=range],input[type=range]{accent-color:#b6a2ff}
+#onizleme .kagit canvas.imzaust{outline-color:#ad94ff}
+/* Keep links purple in all browser color schemes and visited states. */
+:root,:root:not([data-theme="light"]),:root[data-theme="light"],:root[data-theme="dark"]{
+ --acc:#b6a2ff;--on:#19132d;--link:#c5b4ff;
+}
+a:not(.studioBrand),a:not(.studioBrand):visited{color:#c5b4ff!important}
+a:not(.studioBrand):hover{color:#e3d9ff!important}
+a.git,a.git:visited{background:#b6a2ff!important;color:#19132d!important}
+.studioMark{background:transparent url("icon.png") center/contain no-repeat;color:transparent;font-size:0;box-shadow:none}

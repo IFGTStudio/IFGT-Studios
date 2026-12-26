@@ -1,0 +1,55 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fotoğraflı CV hazırlama</title><meta name="description" content="Fotoğraflı CV hazırlama. Ücretsiz, tarayıcıda çalışır."><style>
+:root{--bg:#f5f5f7;--ink:#1d1d1f;--box:#fff;--alt:#e8e8ed;--mut:#66666b;--acc:#b6a2ff;--on:#19132d;--link:#ad94ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#000;--ink:#f5f5f7;--box:#1c1c1e;--alt:#2c2c2e;--mut:#98989d;--acc:#c5b4ff;--on:#19132d;--link:#c5b4ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#000;--ink:#f5f5f7;--box:#1c1c1e;--alt:#2c2c2e;--mut:#98989d;--acc:#c5b4ff;--on:#19132d;--link:#c5b4ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:2.1rem;letter-spacing:-.02em;margin:0}
+header p,small{color:var(--mut)}
+header p{margin:.25rem 0 1.5rem}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:3px;background:var(--alt);border-radius:12px;margin-bottom:1.25rem}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--box);border:0;border-radius:12px;padding:.65rem 1rem}
+button{cursor:pointer;font-weight:500}
+nav button{background:none;border-radius:9px;padding:.4rem}
+nav button[aria-pressed=true]{background:var(--box);box-shadow:0 1px 4px #0003}
+.ana{background:var(--acc);color:var(--on)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+input[type=url],textarea{width:100%}
+#alan{display:block;text-align:center;padding:2.5rem 1.25rem;border-radius:22px;background:var(--box);cursor:pointer}
+#alan.ust{outline:3px solid var(--acc)}
+#harf{display:grid;place-items:center;width:4.5rem;height:4.5rem;margin:0 auto 1rem;border-radius:18px;background:var(--acc);color:var(--on);font-weight:700;font-size:1.1rem}
+#alan small{display:block;margin-top:.4rem}
+.sira{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+canvas,#qr img{max-width:100%;height:auto}
+#onizleme canvas{width:100%;border-radius:8px;margin-top:1rem;box-shadow:0 4px 24px #0002}
+#qr{background:#fff;padding:16px;width:272px;max-width:100%;margin:1rem 0}
+#qr:empty{display:none}
+#editor{margin-top:1rem;background:var(--box);border-radius:18px;padding:.75rem}
+#editor[hidden]{display:none}
+.arac{display:flex;gap:6px;overflow-x:auto}
+#editor button,#editor select{background:var(--alt);white-space:nowrap;border:0;border-radius:10px;color:var(--ink);font:inherit;padding:.5rem .8rem}
+#editor button[aria-pressed=true],#editor button.ana{background:var(--acc);color:var(--on)}
+.sahne{background:#111 repeating-conic-gradient(#222 0 25%,#161616 0 50%) 0 0/20px 20px;border-radius:12px;margin:.75rem 0;padding:8px;text-align:center}
+#tablo{max-width:100%;max-height:60vh;vertical-align:middle}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.6rem;font-size:.9rem}
+.panel input[type=range]{display:block;width:100%;accent-color:var(--link);padding:0}
+summary{cursor:pointer;margin-top:1rem;color:var(--mut)}
+#liste{background:var(--box);border-radius:16px;margin-top:.75rem;overflow:hidden}
+#liste:empty{display:none}
+.satir{display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem;border-top:1px solid var(--alt)}
+.satir:first-child{border:0}
+.satir span{flex:1}
+.satir select{font:inherit;color:var(--ink);background:var(--alt);border:0;border-radius:10px;padding:.45rem .6rem;max-width:45%}
+.satir button{background:var(--acc);color:var(--on);padding:.45rem 1rem;border-radius:10px}
+section[hidden]{display:none}
+#tas .sira:first-child{flex-wrap:nowrap;overflow-x:auto}
+.sira button{white-space:nowrap}
+#imza{width:360px;background:#fff;border-radius:12px;max-width:100%;touch-action:none}
+.kagit{position:relative;margin-top:1rem}
+#onizleme .kagit canvas{display:block;margin:0}
+#onizleme .kagit canvas.imzaust{position:absolute;box-shadow:none;border-radius:0;outline:2px dashed #ad94ff;cursor:move;touch-action:none}
+.sira .renk{width:2.4rem;height:2.4rem;border-radius:50%}
+[data-d][aria-pressed=true]{background:var(--acc);color:var(--on)}
+#alanlar input{display:block;width:100%;margin:.5rem 0}
+</style><style>a,a:visited{color:var(--link);text-decoration:none}.alt{text-align:center;margin-top:2rem}.git{display:inline-block;background:var(--acc);border-radius:12px;padding:.65rem 1.2rem}a.git{color:var(--on)}</style><link rel="stylesheet" href="tools-theme.css"></head><body><div class="studioTop"><div class="studioBar"><a class="studioBrand" href="index.html"><span class="studioMark">I</span> IFGT <b>Studio</b></a><div class="studioLinks"><a href="index.html">Ana sayfa</a><a href="index.html#iletisim">İletişim</a></div></div></div><main><h1>Fotoğraflı CV hazırlama</h1><p>Üç tasarımdan birini ve rengini seç, fotoğrafını ekle, PDF olarak indir.</p><p><a class="git" href="araclar.html#tas">Aracı aç</a></p><p><a href="index.html">← Ana sayfa</a></p></main></body></html>

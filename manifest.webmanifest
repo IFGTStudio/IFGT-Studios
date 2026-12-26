@@ -1,0 +1,1 @@
+{"name": "IFGT Studio", "short_name": "IFGT Studio", "start_url": "./", "display": "standalone", "background_color": "#10111a", "theme_color": "#10111a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
