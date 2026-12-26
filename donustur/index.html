@@ -152,7 +152,7 @@ async function resim(f,tur){
 }
 async function kucult(f,sinir){
   let c=await resim(f,'image/jpeg');
-  for(;;){
+  for(let attempt=0;attempt<30;attempt++){
     for(const q of[.9,.8,.7,.6,.5]){
       const b=await new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(),'image/jpeg',q));
       if(b.size<=sinir)return b;
@@ -160,6 +160,7 @@ async function kucult(f,sinir){
     const[k,x]=tuval(Math.round(c.width*.8),Math.round(c.height*.8));
     x.drawImage(c,0,0,k.width,k.height);c=k;
   }
+  throw new Error('Boyut sınırına ulaşılamadı.');
 }
 async function paket(files,sinir){
   const s=[];
@@ -603,5 +604,5 @@ document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',e=>{
  e.preventDefault();e.stopImmediatePropagation();
  location.href=({don:'donustur/',kare:'qr/',tas:'belgeler/'})[b.dataset.s];
 },true));
-</script></body>
+</script><script src="site-fixes.js"></script></body>
 </html>
